@@ -79,7 +79,8 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-11-27 | L'état du sol, un document par région (10:00) | Électricité : vrai ou faux RGIE fédéral (Q 11:00 + R 12:30) ; rapport conforme valable 25 ans (15:00) |
 | 2026-11-28 | Black Friday -30 % (10:00) ; Rapport de démo Gent : 5 constats élevés (18:30) | Black Friday -30 % (11:30) ; Démo : budget 18,1–54,9 k€ (15:00) ; Démo : échéance label D 12/03/2032 (20:30) |
 | 2026-11-29 | Fichiers acceptés : PDF, Word, photo, scan (10:00) ; Documents NL, rapport FR (18:30) | Vrai ou faux : photo analysée ? (Q 08:30 + R 11:30) ; Black Friday, encore 3 jours (15:00) |
-| 2026-12-01 | Agents et agences (vague 1) | — |
+| 2026-11-30 | Amiante : l'attestation signale de l'amiante, et maintenant ? (IG 10:00, FB 11:15) | Amiante : vrai ou faux maison 2005 en Flandre (Q 11:30 + R 13:00) ; Black Friday jusqu'à demain (15:00) |
+| 2026-12-01 | Agents et agences (vague 1, texte relu : tarifs à jour) | — |
 
 ## En réserve
 
@@ -95,3 +96,5 @@ Routine des 19, 20 et 21/11 : déclenchements reçus seulement le 22/11 à 19:13
 Le 23/11 : à cause de redémarrages du worker, les stories ont été décalées de 08:30/11:30 à 11:00/12:30.
 
 Le 27/11 : à cause de redémarrages du worker, la série a été programmée le matin même. Les stories sont décalées à 11:00, 12:30 et 15:00.
+
+Le 30/11 : la programmation a été interrompue par des redémarrages du worker. Le post FB et les stories ont été décalés (FB 11:15, stories 11:30, 13:00 et 15:00).
