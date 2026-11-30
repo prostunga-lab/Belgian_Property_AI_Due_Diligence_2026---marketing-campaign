@@ -27,8 +27,9 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 - Pros : Solo 149 €/mois (10 dossiers, 14,90 €/dossier) ; Pro 299 €/mois (25 dossiers, 11,96 €/dossier) ; Agence 749 €/mois (80 dossiers). -5 % au semestre, -10 % à l'année. Essai gratuit de 7 jours, carte requise, 5 dossiers max pendant l'essai.
 - Dossier supplémentaire au-delà du quota : 19 €. 1 dossier offert à l'inscription pro. Offre de bienvenue : -20 %.
 - Anciens tarifs (59/99/249 €/mois, dossier sup. 5 €) : ne plus les utiliser. Ne pas écrire « le pack de 3 = le prix d'un mois d'abonnement » : ce n'est plus vrai.
-- Black Friday (relu le 27/11 sur l'accueil et /pricing) : -30 % sur les dossiers à l'unité et sur les 3 premiers mois d'abonnement, jusqu'au 01/12 inclus. Ne pas calculer de prix remisés. Ne plus en parler après le 01/12.
+- Black Friday (relu le 27/11 sur l'accueil et /pricing) : -30 % sur les dossiers à l'unité et sur les 3 premiers mois d'abonnement, jusqu'au 01/12 inclus. Ne pas calculer de prix remisés. Ne plus en parler après le 01/12 (dernière story le 01/12 à 08:30).
 - L'offre de bienvenue -20 % n'apparaît plus sur /pricing au 27/11 : ne plus la citer tant qu'elle n'est pas de retour sur le site.
+- Argument agents (relu le 30/11 sur /pricing) : relire et recouper un dossier à la main prend environ 2 h, soit ~120 € de temps d'agent ; avec un abonnement, un dossier revient entre 9,36 € et 14,90 €. Quota renouvelé chaque mois, non reporté. Essai : 5 dossiers max, un essai par organisation.
 - Toujours relire /pricing avant un post qui cite un prix.
 
 ## Rotation des thèmes
@@ -80,7 +81,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-11-28 | Black Friday -30 % (10:00) ; Rapport de démo Gent : 5 constats élevés (18:30) | Black Friday -30 % (11:30) ; Démo : budget 18,1–54,9 k€ (15:00) ; Démo : échéance label D 12/03/2032 (20:30) |
 | 2026-11-29 | Fichiers acceptés : PDF, Word, photo, scan (10:00) ; Documents NL, rapport FR (18:30) | Vrai ou faux : photo analysée ? (Q 08:30 + R 11:30) ; Black Friday, encore 3 jours (15:00) |
 | 2026-11-30 | Amiante : l'attestation signale de l'amiante, et maintenant ? (IG 10:00, FB 11:15) | Amiante : vrai ou faux maison 2005 en Flandre (Q 11:30 + R 13:00) ; Black Friday jusqu'à demain (15:00) |
-| 2026-12-01 | Agents et agences (vague 1, texte relu : tarifs à jour) | — |
+| 2026-12-01 | Agents et agences (vague 1, texte relu : tarifs à jour) | Black Friday dernier jour (08:30) ; Vrai ou faux : essai 7 jours illimité ? (Q 11:30 + R 15:00) ; ~2 h de relecture vs 9,36–14,90 € par dossier (20:30) |
 
 ## En réserve
 
