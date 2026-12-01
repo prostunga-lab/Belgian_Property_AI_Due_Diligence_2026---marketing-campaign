@@ -82,6 +82,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-11-29 | Fichiers acceptés : PDF, Word, photo, scan (10:00) ; Documents NL, rapport FR (18:30) | Vrai ou faux : photo analysée ? (Q 08:30 + R 11:30) ; Black Friday, encore 3 jours (15:00) |
 | 2026-11-30 | Amiante : l'attestation signale de l'amiante, et maintenant ? (IG 10:00, FB 11:15) | Amiante : vrai ou faux maison 2005 en Flandre (Q 11:30 + R 13:00) ; Black Friday jusqu'à demain (15:00) |
 | 2026-12-01 | Agents et agences (vague 1, texte relu : tarifs à jour) | Black Friday dernier jour (08:30) ; Vrai ou faux : essai 7 jours illimité ? (Q 11:30 + R 15:00) ; ~2 h de relecture vs 9,36–14,90 € par dossier (20:30) |
+| 2026-12-02 | Électricité : installation non conforme, qui paie ? (10:00) | Vrai ou faux : documents impossibles à supprimer ? (Q 08:30 + R 11:30) ; Validation humaine (15:00) |
 
 ## En réserve
 
