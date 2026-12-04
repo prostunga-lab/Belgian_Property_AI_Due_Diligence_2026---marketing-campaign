@@ -84,6 +84,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-01 | Agents et agences (vague 1, texte relu : tarifs à jour) | Black Friday dernier jour (08:30) ; Vrai ou faux : essai 7 jours illimité ? (Q 11:30 + R 15:00) ; ~2 h de relecture vs 9,36–14,90 € par dossier (20:30) |
 | 2026-12-02 | Électricité : installation non conforme, qui paie ? (10:00) | Vrai ou faux : documents impossibles à supprimer ? (Q 08:30 + R 11:30) ; Validation humaine (15:00) |
 | 2026-12-03 | Ce que tu reçois : un rapport PDF pour décider (10:00) | Urbanisme : vrai ou faux, renseignements en Flandre (Q 08:30 + R 11:30) ; Offre de bienvenue -20 % (15:00) |
+| 2026-12-04 | Urbanisme : ton extension a un permis en règle ? (IG 11:00, FB 11:45) | Vrai ou faux : quota reporté ? (Q 17:15 + R 18:30) ; Abonnements -5 % / -10 % (20:30) |
 
 ## En réserve
 
@@ -101,3 +102,5 @@ Le 23/11 : à cause de redémarrages du worker, les stories ont été décalées
 Le 27/11 : à cause de redémarrages du worker, la série a été programmée le matin même. Les stories sont décalées à 11:00, 12:30 et 15:00.
 
 Le 30/11 : la programmation a été interrompue par des redémarrages du worker. Le post FB et les stories ont été décalés (FB 11:15, stories 11:30, 13:00 et 15:00).
+
+Le 04/12 : la routine du 03/12 au soir a été interrompue par des redémarrages du worker ; la série a été programmée le 04/12 entre 10:34 et 16:47, avec des horaires décalés.
