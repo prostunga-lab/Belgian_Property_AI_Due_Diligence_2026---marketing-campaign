@@ -85,6 +85,8 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-02 | Électricité : installation non conforme, qui paie ? (10:00) | Vrai ou faux : documents impossibles à supprimer ? (Q 08:30 + R 11:30) ; Validation humaine (15:00) |
 | 2026-12-03 | Ce que tu reçois : un rapport PDF pour décider (10:00) | Urbanisme : vrai ou faux, renseignements en Flandre (Q 08:30 + R 11:30) ; Offre de bienvenue -20 % (15:00) |
 | 2026-12-04 | Urbanisme : ton extension a un permis en règle ? (IG 11:00, FB 11:45) | Vrai ou faux : quota reporté ? (Q 17:15 + R 18:30) ; Abonnements -5 % / -10 % (20:30) |
+| 2026-12-05 | — (série préparée mais non programmée : demande d'autorisation restée sans réponse) | — |
+| 2026-12-06 | 5 demandes à faire avant le compromis (10:00) ; Un score que tu peux vérifier (18:30) | Vrai ou faux : attestation de sol et parcelle (Q 08:30 + R 11:30) ; 1 dossier offert aux pros (15:00) |
 
 ## En réserve
 
