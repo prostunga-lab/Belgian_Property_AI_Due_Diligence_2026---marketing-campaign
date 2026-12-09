@@ -87,6 +87,9 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-04 | Urbanisme : ton extension a un permis en règle ? (IG 11:00, FB 11:45) | Vrai ou faux : quota reporté ? (Q 17:15 + R 18:30) ; Abonnements -5 % / -10 % (20:30) |
 | 2026-12-05 | — (série préparée mais non programmée : demande d'autorisation restée sans réponse) | — |
 | 2026-12-06 | 5 demandes à faire avant le compromis (10:00) ; Un score que tu peux vérifier (18:30) | Vrai ou faux : attestation de sol et parcelle (Q 08:30 + R 11:30) ; 1 dossier offert aux pros (15:00) |
+| 2026-12-07 | — (déclenchement reçu seulement le 08/12 à 19:14) | — |
+| 2026-12-08 | — (idem) | — |
+| 2026-12-09 | PEB : même consommation, pas la même lettre (10:00) | PEB : vrai ou faux, un F/G empêche de vendre ? (Q 08:30 + R 11:30) ; Ré-analyse gratuite, échec non décompté (15:00) |
 
 ## En réserve
 
@@ -106,3 +109,5 @@ Le 27/11 : à cause de redémarrages du worker, la série a été programmée le
 Le 30/11 : la programmation a été interrompue par des redémarrages du worker. Le post FB et les stories ont été décalés (FB 11:15, stories 11:30, 13:00 et 15:00).
 
 Le 04/12 : la routine du 03/12 au soir a été interrompue par des redémarrages du worker ; la série a été programmée le 04/12 entre 10:34 et 16:47, avec des horaires décalés.
+
+Les 07 et 08/12 : les déclenchements des 06, 07 et 08/12 n'ont été reçus que le 08/12 à 19:14 ; rien n'a pu être programmé pour ces deux jours. La série du 09/12 a été programmée entre le 08/12 19:19 et le 09/12 09:49 (redémarrages du worker), aux horaires prévus.
