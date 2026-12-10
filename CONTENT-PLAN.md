@@ -91,6 +91,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-08 | — (idem) | — |
 | 2026-12-09 | PEB : même consommation, pas la même lettre (10:00) | PEB : vrai ou faux, un F/G empêche de vendre ? (Q 08:30 + R 11:30) ; Ré-analyse gratuite, échec non décompté (15:00) |
 | 2026-12-10 | Documents selon le bien : copropriété, citerne, bail, plans et factures (10:00) | Vrai ou faux : indiquer soi-même la région ? (Q 08:30 + R 11:30) ; Premier rapport en moins de 2 min (15:00) |
+| 2026-12-11 | Confidentialité : tes documents, c'est toi qui décides (10:00) | Vrai ou faux : abonnement obligatoire ? (Q 08:30 + R 11:30) ; Pack de 3 à 59 € pour comparer (15:00) |
 
 ## En réserve
 
