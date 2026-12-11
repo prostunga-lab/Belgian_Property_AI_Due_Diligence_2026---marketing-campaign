@@ -92,6 +92,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-09 | PEB : même consommation, pas la même lettre (10:00) | PEB : vrai ou faux, un F/G empêche de vendre ? (Q 08:30 + R 11:30) ; Ré-analyse gratuite, échec non décompté (15:00) |
 | 2026-12-10 | Documents selon le bien : copropriété, citerne, bail, plans et factures (10:00) | Vrai ou faux : indiquer soi-même la région ? (Q 08:30 + R 11:30) ; Premier rapport en moins de 2 min (15:00) |
 | 2026-12-11 | Confidentialité : tes documents, c'est toi qui décides (10:00) | Vrai ou faux : abonnement obligatoire ? (Q 08:30 + R 11:30) ; Pack de 3 à 59 € pour comparer (15:00) |
+| 2026-12-12 | Sol : une vieille citerne ? Regarde aussi le sol (10:00) | Vrai ou faux : bodemattest après la signature ? (Q 08:30 + R 11:30) ; Dossier NL, rapport FR (15:00) |
 
 ## En réserve
 
@@ -113,3 +114,5 @@ Le 30/11 : la programmation a été interrompue par des redémarrages du worker.
 Le 04/12 : la routine du 03/12 au soir a été interrompue par des redémarrages du worker ; la série a été programmée le 04/12 entre 10:34 et 16:47, avec des horaires décalés.
 
 Les 07 et 08/12 : les déclenchements des 06, 07 et 08/12 n'ont été reçus que le 08/12 à 19:14 ; rien n'a pu être programmé pour ces deux jours. La série du 09/12 a été programmée entre le 08/12 19:19 et le 09/12 09:49 (redémarrages du worker), aux horaires prévus.
+
+Le 11/12 : la routine a été reçue à 19:13 mais la série du 12/12 n'a été programmée que vers 23:50 (redémarrages du worker), aux horaires prévus.
