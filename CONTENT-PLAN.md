@@ -93,6 +93,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-10 | Documents selon le bien : copropriété, citerne, bail, plans et factures (10:00) | Vrai ou faux : indiquer soi-même la région ? (Q 08:30 + R 11:30) ; Premier rapport en moins de 2 min (15:00) |
 | 2026-12-11 | Confidentialité : tes documents, c'est toi qui décides (10:00) | Vrai ou faux : abonnement obligatoire ? (Q 08:30 + R 11:30) ; Pack de 3 à 59 € pour comparer (15:00) |
 | 2026-12-12 | Sol : une vieille citerne ? Regarde aussi le sol (10:00) | Vrai ou faux : bodemattest après la signature ? (Q 08:30 + R 11:30) ; Dossier NL, rapport FR (15:00) |
+| 2026-12-13 | Amiante : 4 points vérifiés sur l'attestation (10:00) | Vrai ou faux : amiante obligatoire à Bruxelles ? (Q 08:30 + R 11:30) ; Chaque constat relié à sa page source (15:00) |
 
 ## En réserve
 
