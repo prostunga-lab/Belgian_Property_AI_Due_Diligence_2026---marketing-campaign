@@ -95,6 +95,8 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-12 | Sol : une vieille citerne ? Regarde aussi le sol (10:00) | Vrai ou faux : bodemattest après la signature ? (Q 08:30 + R 11:30) ; Dossier NL, rapport FR (15:00) |
 | 2026-12-13 | Amiante : 4 points vérifiés sur l'attestation (10:00) | Vrai ou faux : amiante obligatoire à Bruxelles ? (Q 08:30 + R 11:30) ; Chaque constat relié à sa page source (15:00) |
 | 2026-12-14 | Électricité : 5 points vérifiés sur le rapport (10:00) | Vrai ou faux : non conforme = vente impossible ? (Q 08:30 + R 11:30) ; Échéance de 18 mois calculée (15:00) |
+| 2026-12-15 | — (rien publié, voir incident) | — |
+| 2026-12-16 | Urbanisme : 6 points vérifiés avant d'acheter (10:00) | Vrai ou faux : les renseignements, à moi de les chercher ? (Q 08:30 + R 11:30) ; Superficies contradictoires (15:00) |
 
 ## En réserve
 
@@ -118,3 +120,5 @@ Le 04/12 : la routine du 03/12 au soir a été interrompue par des redémarrages
 Les 07 et 08/12 : les déclenchements des 06, 07 et 08/12 n'ont été reçus que le 08/12 à 19:14 ; rien n'a pu être programmé pour ces deux jours. La série du 09/12 a été programmée entre le 08/12 19:19 et le 09/12 09:49 (redémarrages du worker), aux horaires prévus.
 
 Le 11/12 : la routine a été reçue à 19:13 mais la série du 12/12 n'a été programmée que vers 23:50 (redémarrages du worker), aux horaires prévus.
+
+Le 15/12 : la routine du 14/12 au soir a été interrompue par des redémarrages du worker ; la série urbanisme préparée pour le 15/12 (visuels dans visuels/2026-12-15) n'a pu être programmée que le 15/12 vers 18:30. Rien n'a été publié pour BIDD le 15/12 ; la série a été reportée au 16/12, aux horaires habituels.
