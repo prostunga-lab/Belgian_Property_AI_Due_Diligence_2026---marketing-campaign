@@ -106,6 +106,7 @@ L'abonnement Metricool n'est pas renouvelé (info du 15/12). Remplacement mis en
 | 2026-12-15 | — (rien publié, voir incident) | — |
 | 2026-12-16 | Urbanisme : 6 points vérifiés avant d'acheter (10:00) | Vrai ou faux : les renseignements, à moi de les chercher ? (Q 08:30 + R 11:30) ; Superficies contradictoires (15:00) |
 | 2026-12-17 | Cas pratique : 185 m² dans l'acte, 240 m² dans le PEB (13:00) | Vrai ou faux : écart de surface = infraction ? (Q 13:30 + R 15:30) ; L'outil signale, tu décides (17:30) |
+| 2026-12-18 | Agents et agences : formules Solo / Pro / Agence (10:00) | Vrai ou faux : les dossiers non utilisés passent au mois suivant ? (Q 08:30 + R 11:30) ; ~2 h de relecture vs 9,36–14,90 € par dossier (15:00) |
 
 ## En réserve
 
