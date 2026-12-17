@@ -32,7 +32,7 @@ Le script convertit lui-même ce jeton en jeton de page.
 Dépôt → **Settings** → **Secrets and variables** → **Actions** :
 - Onglet **Secrets** → **New repository secret** : nom `META_PAGE_TOKEN`, valeur = le jeton.
 - Onglet **Variables** → **New repository variable** :
-  - `META_PAGE_ID` = l'identifiant de la page (probablement `122098105455547759`, celui qui apparaît dans les liens des publications Facebook).
+  - `META_PAGE_ID` = `1485546651301015` (page « Belgian Immo Due Diligence », identifiant lu via Meta le 17/12).
   - `META_IG_USER_ID` : laisser vide au début ; l'étape 5 l'affiche.
   - `GRAPH_API_VERSION` (facultatif) : par défaut `v23.0`.
 
