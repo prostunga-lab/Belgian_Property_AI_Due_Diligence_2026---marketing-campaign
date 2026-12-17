@@ -97,6 +97,7 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 | 2026-12-14 | Électricité : 5 points vérifiés sur le rapport (10:00) | Vrai ou faux : non conforme = vente impossible ? (Q 08:30 + R 11:30) ; Échéance de 18 mois calculée (15:00) |
 | 2026-12-15 | — (rien publié, voir incident) | — |
 | 2026-12-16 | Urbanisme : 6 points vérifiés avant d'acheter (10:00) | Vrai ou faux : les renseignements, à moi de les chercher ? (Q 08:30 + R 11:30) ; Superficies contradictoires (15:00) |
+| 2026-12-17 | Cas pratique : 185 m² dans l'acte, 240 m² dans le PEB (13:00) | Vrai ou faux : écart de surface = infraction ? (Q 13:30 + R 15:30) ; L'outil signale, tu décides (17:30) |
 
 ## En réserve
 
@@ -122,3 +123,5 @@ Les 07 et 08/12 : les déclenchements des 06, 07 et 08/12 n'ont été reçus que
 Le 11/12 : la routine a été reçue à 19:13 mais la série du 12/12 n'a été programmée que vers 23:50 (redémarrages du worker), aux horaires prévus.
 
 Le 15/12 : la routine du 14/12 au soir a été interrompue par des redémarrages du worker ; la série urbanisme préparée pour le 15/12 (visuels dans visuels/2026-12-15) n'a pu être programmée que le 15/12 vers 18:30. Rien n'a été publié pour BIDD le 15/12 ; la série a été reportée au 16/12, aux horaires habituels.
+
+Le 17/12 : la routine du 16/12 au soir (visuels prêts à 19:14) a de nouveau été interrompue par un redémarrage du worker ; la série du 17/12 a été programmée le 17/12 vers 12:20, avec des horaires décalés (post 13:00, stories 13:30, 15:30 et 17:30). L'utilisateur a indiqué le 15/12 que l'abonnement Metricool n'est pas renouvelé : une solution de remplacement est à choisir.
