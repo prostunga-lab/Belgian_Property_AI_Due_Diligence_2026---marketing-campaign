@@ -32,6 +32,14 @@ Créneaux (meilleures heures Metricool) : publications à 09:30, 10:00 ou 12:30 
 - Argument agents (relu le 30/11 sur /pricing) : relire et recouper un dossier à la main prend environ 2 h, soit ~120 € de temps d'agent ; avec un abonnement, un dossier revient entre 9,36 € et 14,90 €. Quota renouvelé chaque mois, non reporté. Essai : 5 dossiers max, un essai par organisation.
 - Toujours relire /pricing avant un post qui cite un prix.
 
+## Publication : bascule de Metricool vers GitHub Actions + API Meta
+
+L'abonnement Metricool n'est pas renouvelé (info du 15/12). Remplacement mis en place le 17/12 : le workflow `.github/workflows/publier-meta.yml` publie toutes les 15 minutes les contenus de `programmation/AAAA-MM-JJ.json` (format et configuration : `programmation/LISEZMOI.md`).
+
+- **Tant que le secret `META_PAGE_TOKEN` n'est pas configuré** (ou que le mode « verifier » n'a pas réussi) : continuer à programmer dans Metricool, et ne rien mettre dans `programmation/`.
+- **Une fois la configuration validée** : ne plus rien programmer dans Metricool. Écrire un fichier `programmation/AAAA-MM-JJ.json` par jour (une entrée par réseau), le valider avec `python3 publisher/publish.py --valider`, commit et push. Préparer plusieurs jours d'avance quand c'est possible.
+- Contrôle : lire `programmation/etat.json` (statuts publie / echec / trop_tard) pour la veille avant de préparer la suite.
+
 ## Rotation des thèmes
 
 | # | Thème | Source sur le site |
