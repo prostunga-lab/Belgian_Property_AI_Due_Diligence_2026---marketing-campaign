@@ -59,4 +59,4 @@ const page = ({ dark = true, story = false, body, url = 'belgimmo-duediligence.b
 
 const INDIC = LEGAL + ' Montants indicatifs, variables selon le bien, la région et le prestataire.';
 
-module.exports={page,TEAL,YELLOW,LEGAL,INDIC};
+module.exports={page,TEAL,YELLOW,CREAM,INK,LEGAL,INDIC,css,logo};
