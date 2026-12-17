@@ -1,0 +1,71 @@
+name: Publier sur Instagram et Facebook
+
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "publier, simuler (dry run) ou verifier (jeton et comptes)"
+        default: simuler
+        type: choice
+        options: [simuler, verifier, publier]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publier-meta
+  cancel-in-progress: false
+
+jobs:
+  publier:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Vérifier la programmation
+        run: python3 publisher/publish.py --valider
+
+      - name: Vérifier le jeton et les comptes
+        if: github.event_name == 'workflow_dispatch' && inputs.mode == 'verifier'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
+        run: python3 publisher/publish.py --check
+
+      - name: Publier ce qui est dû
+        if: github.event_name == 'schedule' || inputs.mode != 'verifier'
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ vars.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
+          DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.mode == 'simuler') && '1' || '' }}
+        run: |
+          if [ -z "$META_PAGE_TOKEN" ] && [ "$DRY_RUN" != "1" ]; then
+            echo "Secret META_PAGE_TOKEN absent : rien n'est publié."
+            exit 0
+          fi
+          python3 publisher/publish.py
+
+      - name: Enregistrer l'état
+        if: always()
+        run: |
+          git config user.name "publication-meta"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add programmation/etat.json 2>/dev/null || true
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "État de publication $(date -u +%FT%H:%MZ)"
+          for i in 1 2 3 4; do
+            git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push -q origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+            sleep $((i * 5))
+          done
+          echo "Impossible d'enregistrer l'état" && exit 1
