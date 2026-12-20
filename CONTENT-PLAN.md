@@ -108,6 +108,7 @@ L'abonnement Metricool n'est pas renouvelé (info du 15/12). Remplacement mis en
 | 2026-12-17 | Cas pratique : 185 m² dans l'acte, 240 m² dans le PEB (13:00) | Vrai ou faux : écart de surface = infraction ? (Q 13:30 + R 15:30) ; L'outil signale, tu décides (17:30) |
 | 2026-12-18 | Agents et agences : formules Solo / Pro / Agence (10:00) | Vrai ou faux : les dossiers non utilisés passent au mois suivant ? (Q 08:30 + R 11:30) ; ~2 h de relecture vs 9,36–14,90 € par dossier (15:00) |
 | 2026-12-19 | Documents de vente par région (10:00) ; Reel « Comment ça marche » (18:30) | Vrai ou faux : attestation du sol identique dans les 3 régions ? (Q 08:30 + R 11:30) ; Région détectée avec sa source (15:00) |
+| 2026-12-20 | Prix particuliers : 39 € / 59 € / 89 €, aperçu gratuit (14:00) ; Reel « Cas 185/240 » (18:30) | Vrai ou faux : payer avant de voir ? (Q 13:00 + R 15:00) ; Un dossier = jusqu'à 25 documents (16:30) |
 
 Reels pilotes (visuels/reels/, IG + FB, 18:30) : 19/12 « Comment ça marche » ; 20/12 « Cas 185/240 » (FB → /demo) ; 21/12 « Électricité 18 mois » (FB → /guides/controle-electrique). Ne pas programmer d'autre contenu BIDD à 18:30 ces jours-là.
 
@@ -138,3 +139,5 @@ Le 11/12 : la routine a été reçue à 19:13 mais la série du 12/12 n'a été 
 Le 15/12 : la routine du 14/12 au soir a été interrompue par des redémarrages du worker ; la série urbanisme préparée pour le 15/12 (visuels dans visuels/2026-12-15) n'a pu être programmée que le 15/12 vers 18:30. Rien n'a été publié pour BIDD le 15/12 ; la série a été reportée au 16/12, aux horaires habituels.
 
 Le 17/12 : la routine du 16/12 au soir (visuels prêts à 19:14) a de nouveau été interrompue par un redémarrage du worker ; la série du 17/12 a été programmée le 17/12 vers 12:20, avec des horaires décalés (post 13:00, stories 13:30, 15:30 et 17:30). L'utilisateur a indiqué le 15/12 que l'abonnement Metricool n'est pas renouvelé : une solution de remplacement est à choisir.
+
+Le 20/12 : la routine du 19/12 au soir (visuels prêts et poussés vers 19:30) a été interrompue par un redémarrage du worker ; la série du 20/12 a été programmée le 20/12 vers 12:22, avec des horaires décalés (stories 13:00, 15:00 et 16:30, post 14:00). Tout le contenu BIDD du 19/12 est publié, Reel compris.
